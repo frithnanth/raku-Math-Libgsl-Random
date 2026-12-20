@@ -16,7 +16,7 @@
   "builder": "Distribution::Builder::MakeFromJSON",
   "depends": [
     "Distribution::Builder::MakeFromJSON",
-    "Math::Libgsl::Constants"
+    "Math::Libgsl::Constants:ver<0.0.14+>"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Random Number Generation.",
   "license": "Artistic-2.0",
