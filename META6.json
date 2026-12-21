@@ -29,7 +29,7 @@
   "resources": [
     "libraries/gslhelper"
   ],
-  "source-url": "git://github.com/frithnanth/raku-Math-Libgsl-Random.git",
+  "source-url": "https://github.com/frithnanth/raku-Math-Libgsl-Random.git",
   "tags": [
     "math",
     "nativecall"
